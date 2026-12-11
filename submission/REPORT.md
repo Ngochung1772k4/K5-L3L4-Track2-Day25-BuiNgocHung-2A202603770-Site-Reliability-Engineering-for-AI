@@ -1,6 +1,6 @@
 # Báo cáo Day 25: SRE cho dịch vụ LLM
 
-Họ tên: Bui Ngoc Hung · MSSV: 2A202603770 · Máy đo: 12th Gen Intel Core i5-12450H, 12 luồng logic (`os.cpu_count()`), Windows 11 Home 10.0.26200, Python 3.13.15 (`meta.python` trong mọi `results/*.json`), seed 25.
+Họ tên: Bùi Ngọc Hùng · MSSV: 2A202603770 · Máy đo: 12th Gen Intel Core i5-12450H, 12 luồng logic (`os.cpu_count()`), Windows 11 Home 10.0.26200, Python 3.13.15 (`meta.python` trong mọi `results/*.json`), seed 25.
 
 Mọi số liệu dẫn kèm đường dẫn tệp trong `results/`. Quy ước thư mục:
 
